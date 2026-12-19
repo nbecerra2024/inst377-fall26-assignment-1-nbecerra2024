@@ -1,0 +1,55 @@
+<html>
+
+    <head>
+        <title>Contact Me page</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="contact.js" defer></script>
+    </head>
+
+    <body>
+
+        <header class="bar">
+            <h1>Contact Me!</h1>
+        </header>
+
+        <nav id="mainNavigation">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+
+        <div id="contactContainer">
+            <h2>Contact Me!</h2>
+            <p>Feel free to leave any questions or feedback about my website!</p>
+
+            <form name="feedbackForm" method="get" 
+                onsubmit="return formValidation()" action="success.html"> <!-- creates the submisison form as required, as based on class examples-->
+
+                <label for="fullName">Enter your Full Name:</label>
+                <br>
+                <input type="text" id="fullName" required>
+                <br><br>
+
+                <label for="contactDate">Enter the date:</label>
+                <br>
+                <input type="date" id="contactDate" required>
+                <br><br>
+
+                <label for="message">Type your message or concern below!</label>
+                <br>
+                <textarea id="message" rows="6" cols="40" required></textarea> <!--added to make the large textbox for user input box -->
+
+                <br><br>
+                <input type="submit" id="contactButton" value="Submit">
+            </form>
+        </div>
+
+        <footer class="footer">
+            <p>Copyright of Nathalie Becerra!</p>
+        </footer>
+
+    </body>
+
+</html>

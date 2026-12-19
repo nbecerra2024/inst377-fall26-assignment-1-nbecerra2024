@@ -1,0 +1,184 @@
+/* styling inspired by class files! */
+
+/* HOMEPAGE STYLING */
+
+body {
+    background-color: #FFF0F5;
+    font-family: Arial;
+    color: #803D56;
+}
+.bar {
+    text-align: center;
+    background-color: #F4B6C2;
+    color: #803D56;
+    padding: 10px;
+    border-radius: 15px;
+}
+.footer { /* styling for copyright footer section thingy*/
+
+    text-align: center;
+    background-color: #F4B6C2;
+    color: #803D56;
+    padding: 10px;
+    border-radius: 15px;
+    clear: both;
+}
+
+/* styling for main naviagation bar */
+#mainNavigation {
+    background-color: #c77c9a;
+    text-align: center;
+    border-radius: 10px;
+}
+#mainNavigation li {
+    display: inline-block;
+    position: relative;
+    padding: 15px;
+}
+#mainNavigation li:hover {
+    background-color: #C65B85;
+    border-radius: 10px;
+}
+#mainNavigation a {
+    color: white;
+    text-decoration: none;
+}
+
+/* styling for main body/content area, used similar to class examples */
+#mainContainer {
+    width: 100%;
+    margin-bottom: 10px;
+}
+#mainContent {
+    width: 60%;
+    float: left;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #F4B6C2;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.contentBox {
+    background-color: #FFF0F5;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+#sidebar { /* styling for the smaller side section */
+    width: 28%;
+    float: right;
+    text-align: center;
+    background-color: #F4B6C2;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+#contactButton { /* styling for the button, and the hovering effect*/
+    background-color: #C65B85;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+#contactButton:hover {
+    background-color: #9a7a85;
+}
+
+/* GAMES PAGE STYLING */
+
+/* styling for the main game container/section */
+#gameContainerBox {
+    text-align: center;
+    padding: 15px;
+}
+
+/* styling for the user' result box */
+#userBox {
+    width: 40%;
+    float: left;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #F4B6C2;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* styling for the computer's resylt box */
+#computerBox {
+    width: 40%;
+    float: right;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #F4B6C2;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* additonal styling for the submit button + effect */
+#gameButton {
+    background-color: #C65B85;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+#gameButton:hover {
+    background-color: #9a7a85;
+}
+/* styling for the dropdown options */
+#game_choice {
+    background-color: #F4B6C2;
+    color: #803D56;
+    padding: 5px;
+}
+
+/* CONTACT PAGE STYLING */
+
+/* Styling for contact form section */
+#contactContainer {
+    background-color: #F4B6C2;
+    border: 2px solid black;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    width: 60%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+/* styling for the inputs */
+#fullName {
+    background-color: #FFF0F5;
+    color: #803D56;
+    padding: 5px;
+    border-radius: 5px;
+}
+#contactDate {
+    background-color: #FFF0F5;
+    color: #803D56;
+    padding: 5px;
+    border-radius: 5px;
+}
+/* Styling for the large message textbox */
+#message {
+    background-color: #FFF0F5;
+    color: #803D56;
+    padding: 10px;
+    border-radius: 10px;
+    width: 80%;
+}
+
+
+
+/* STYLING FOR THE SUCCESS PAGE FOR CONTACT FORM*/
+
+#successBox {
+    text-align: center;
+    background-color: #F4B6C2;
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    margin-top: 50px;
+}

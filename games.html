@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title>games page</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="games.js" defer></script>
+    </head>
+
+    <body>
+
+        <header class="bar">
+            <h1>Welcome to Games Page!</h1>
+        </header>
+
+        <nav id="mainNavigation">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+
+        <div id="gameContainerBox">
+            <h2>Rock, Paper, Scissors!</h2>
+            <p>Choose an option and see if you can beat the computer!</p>
+
+            <!-- added the required form for selecting the game -->
+            <form name="game_form" onsubmit="playGame(); return false;">
+
+                <label for="game_choice">Make your choice:</label>
+
+                <select id="game_choice" name="game_choice">
+                    <option value="rock">Rock</option>
+                    <option value="paper">PAper</option>
+                    <option value="scissors">Scissors</option>
+                </select>
+
+                <input type="submit" id="gameButton" value="Submit">
+
+            </form>
+
+            <!-- Boxes displaying the game selections -->
+            <div id="userBox">
+                <h2>You Chose:</h2>
+                <p id="userChoice"></p>
+            </div>
+
+            <div id="computerBox">
+                <h2>Computer Chose:</h2>
+                <p id="computerChoice"></p>
+            </div>
+
+        </div>
+
+        <footer class="footer">
+            <p>Copyright of Nathalie Becerra!</p>
+        </footer>
+
+    </body>
+
+</html>
